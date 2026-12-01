@@ -11,6 +11,12 @@
 [submodule "JABBA3"]
 	path = JABBA3
 	url = https://github.com/Henning-Winker/JABBA3
+[submodule "JARA2"]
+	path = JARA2
+	url = https://github.com/Henning-Winker/JARA2
+[submodule "casimir"]
+	path = casimir
+	url = https://github.com/Henning-Winker/casimir
 [submodule "cpueTargeting"]
 	path = cpueTargeting
 	url = https://github.com/Henning-Winker/cpueTargeting
