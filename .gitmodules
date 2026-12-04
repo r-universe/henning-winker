@@ -8,9 +8,15 @@
 [submodule "FLicc"]
 	path = FLicc
 	url = https://github.com/Henning-Winker/FLicc
+[submodule "FLiccApp"]
+	path = FLiccApp
+	url = https://github.com/sschirico/FLiccApp
 [submodule "JABBA3"]
 	path = JABBA3
 	url = https://github.com/Henning-Winker/JABBA3
+[submodule "JABBA3App"]
+	path = JABBA3App
+	url = https://github.com/sschirico/JABBA3App
 [submodule "JARA2"]
 	path = JARA2
 	url = https://github.com/Henning-Winker/JARA2
