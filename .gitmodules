@@ -5,6 +5,12 @@
 [submodule "FLOSS"]
 	path = FLOSS
 	url = https://github.com/Henning-Winker/FLOSS
+[submodule "FLacc"]
+	path = FLacc
+	url = https://github.com/Henning-Winker/FLacc
+[submodule "FLaccApp"]
+	path = FLaccApp
+	url = https://github.com/Henning-Winker/FLaccApp
 [submodule "FLicc"]
 	path = FLicc
 	url = https://github.com/Henning-Winker/FLicc
@@ -29,3 +35,6 @@
 [submodule "mmsyFM"]
 	path = mmsyFM
 	url = https://github.com/Henning-Winker/mmsyFM
+[submodule "ss3diags2"]
+	path = ss3diags2
+	url = https://github.com/Henning-Winker/ss3diags2
